@@ -5,14 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bruna Sousa — Designer</title>
   <meta name="description" content="Portfólio de Bruna Sousa, designer: identidades visuais e campanhas para causas como sustentabilidade, inclusão e a Amazônia.">
+  <meta name="theme-color" content="#EDEDED">
+  <meta name="color-scheme" content="light">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="nav">
-    <a href="#topo" class="nav__brand">Bruna Sousa<span class="nav__role"> — Designer</span></a>
+    <a href="#topo" class="nav__brand" translate="no">Bruna Sousa<span class="nav__role">— Designer</span></a>
     <nav class="nav__links" aria-label="Seções">
       <a href="#projetos">Projetos</a>
       <a href="#sobre">Sobre</a>
@@ -20,20 +25,24 @@
     </nav>
   </header>
 
-  <main>
+  <main id="conteudo" tabindex="-1">
     <!-- S1 · Intro + peças avulsas -->
     <section class="hero" id="topo">
       <div class="hero__text">
-        <p class="eyebrow" data-reveal>Portfólio 2025—2026</p>
-        <h1 class="hero__title" data-reveal>Portfólio</h1>
-        <p class="hero__lead" data-reveal>Designer em formação pela Universidade do Estado do Pará (UEPA), com foco em identidade visual, branding e design editorial. Uma base acadêmica complementada pela prática na comunicação do TRT-8, criando identidades e campanhas para causas como sustentabilidade, inclusão e a Amazônia.</p>
+        <p class="eyebrow" data-reveal>Portfólio 2025–2026</p>
+        <h1 class="hero__title" data-split>Identidade visual e campanhas para causas públicas</h1>
+        <p class="hero__lead" data-reveal>Designer em formação pela UEPA. Na comunicação do TRT-8, criei identidades e campanhas sobre sustentabilidade, inclusão e a Amazônia.</p>
         <div class="hero__ctas" data-reveal>
           <a href="#projetos" class="btn btn--primary">Ver projetos</a>
           <a href="#contato" class="btn btn--ghost">Contato</a>
         </div>
       </div>
-      <div class="mosaic" aria-label="Peças avulsas — clique para ver o projeto">
-        <!-- colunas preenchidas pelo main.js -->
+      <div class="mosaic-wrap">
+        <div class="mosaic" role="group" aria-label="Peças avulsas — clique para ver o projeto">
+          <!-- colunas preenchidas pelo main.js -->
+        </div>
+        <!-- o mosaico se move sem parar: quem quiser pode pausar (WCAG 2.2.2) -->
+        <button class="mosaic__toggle" type="button" aria-pressed="false" aria-label="Pausar o movimento das peças" hidden></button>
       </div>
     </section>
 
@@ -42,18 +51,18 @@
       <div class="projects__head container">
         <div>
           <p class="eyebrow" data-reveal>Projetos</p>
-          <h2 class="h2" data-reveal>Projetos selecionados</h2>
+          <h2 class="h2" data-split>Projetos selecionados</h2>
         </div>
         <p class="muted" data-reveal>4 projetos · TRT-8 · 2026</p>
       </div>
 
-      <div class="carousel" aria-roledescription="carrossel" aria-label="Projetos">
+      <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Projetos">
         <div class="carousel__track"><!-- slides via main.js --></div>
       </div>
 
       <div class="carousel__controls">
         <button class="arrow" data-dir="-1" aria-label="Projeto anterior"><i data-icon="arrow-left"></i></button>
-        <div class="dots" role="tablist" aria-label="Escolher projeto"></div>
+        <div class="dots" role="group" aria-label="Escolher projeto"></div>
         <button class="arrow" data-dir="1" aria-label="Próximo projeto"><i data-icon="arrow-right"></i></button>
       </div>
 
@@ -68,35 +77,35 @@
     <section class="about container" id="sobre">
       <div class="about__left">
         <p class="eyebrow" data-reveal>Sobre</p>
-        <h2 class="h2" data-reveal>Bruna Sousa</h2>
-        <div class="about__bio" data-reveal>
+        <h2 class="h2" data-split>Bruna Sousa</h2>
+        <div class="about__bio" data-stagger>
           <p>Curso a graduação em Design na Universidade do Estado do Pará (UEPA). Foi na universidade que construí a base do meu trabalho: tipografia, grid, teoria das cores, hierarquia visual e um pensamento de projeto que começa no diagnóstico e chega ao conceito, aplicado em identidades visuais, projetos editoriais e sinalização.</p>
           <p>Essa formação ganhou prática na Assessoria de Comunicação do TRT-8 (2025–2026), atendendo dezenas de setores com conteúdo para redes sociais, e-mail marketing e comunicação interna, identidades para eventos e programas, publicações institucionais e peças físicas para fornecedores, do conceito ao fechamento de arquivos para produção. O que mais me move é desenvolver identidades visuais e pensar estrategicamente os caminhos que uma marca ou campanha precisa seguir para falar com o seu público.</p>
         </div>
 
-        <div class="cv-grid" data-reveal>
-          <div class="cv-block">
+        <div class="cv-grid">
+          <div class="cv-block" data-stagger>
             <p class="eyebrow">Formação</p>
             <div class="cv-row">
               <div><strong>Graduação em Design</strong><span>Universidade do Estado do Pará (UEPA) · Belém, PA</span></div>
-              <span class="cv-date">2023 — 2026</span>
+              <span class="cv-date">2023–2026</span>
             </div>
             <div class="cv-row">
               <div><strong>Inglês</strong><span>Intermediário (B2)</span></div>
             </div>
           </div>
-          <div class="cv-block">
+          <div class="cv-block" data-stagger>
             <p class="eyebrow">Experiência</p>
             <div class="cv-row">
               <div><strong>Estágio em Design Gráfico</strong><span>Assessoria de Comunicação — TRT-8 · Belém, PA</span></div>
-              <span class="cv-date">2025 — 2026</span>
+              <span class="cv-date">2025–2026</span>
             </div>
           </div>
         </div>
       </div>
 
       <div class="about__right">
-        <div class="cv-block" data-reveal>
+        <div class="cv-block" data-stagger>
           <p class="eyebrow">Áreas de atuação</p>
           <ul class="areas-main">
             <li>Identidade visual</li>
@@ -108,26 +117,28 @@
           </ul>
         </div>
 
-        <div class="cv-block" data-reveal>
+        <div class="cv-block" data-stagger>
           <p class="eyebrow">Ferramentas</p>
           <ul class="tools">
-            <li><strong>Illustrator</strong><span>criação de peças, logotipos e identidades visuais em geral</span></li>
-            <li><strong>Photoshop</strong><span>manipulação e tratamento das peças com imagens</span></li>
-            <li><strong>InDesign</strong><span>diagramação de revistas, publicações e apresentações</span></li>
-            <li><strong>Lightroom</strong><span>tratamento de fotografias de eventos e sessões</span></li>
-            <li><strong>Figma</strong><span>layouts, protótipos e organização de referências</span></li>
-            <li><strong>Claude</strong><span>automações no geral</span></li>
+            <li><strong translate="no">Illustrator</strong><span>criação de peças, logotipos e identidades visuais em geral</span></li>
+            <li><strong translate="no">Photoshop</strong><span>manipulação e tratamento das peças com imagens</span></li>
+            <li><strong translate="no">InDesign</strong><span>diagramação de revistas, publicações e apresentações</span></li>
+            <li><strong translate="no">Lightroom</strong><span>tratamento de fotografias de eventos e sessões</span></li>
+            <li><strong translate="no">Figma</strong><span>layouts, protótipos e organização de referências</span></li>
+            <li><strong translate="no">Claude</strong><span>automações no geral</span></li>
           </ul>
         </div>
 
-        <!-- Contato (versão compacta, junto do conteúdo) — ao rolar, "desce" para a S4 -->
-        <div class="contact-mini" data-reveal>
+        <!-- Contato (versão compacta, junto do conteúdo) — ao rolar, "desce" para a S4.
+             É só o ponto de partida da animação: some no celular e para o leitor de tela,
+             que encontram o contato completo na S4. -->
+        <div class="contact-mini" data-reveal aria-hidden="true">
           <p class="eyebrow" data-pair="eyebrow">Contato</p>
-          <h3 class="contact-mini__title" data-pair="title">Vamos conversar?</h3>
-          <p class="contact-mini__mail" data-pair="mail">bsvaz.design@gmail.com</p>
+          <p class="contact-mini__title" data-pair="title">Vamos conversar?</p>
+          <p class="contact-mini__mail" data-pair="mail"><a class="mail-link" href="mailto:bsvaz.design@gmail.com" tabindex="-1">bsvaz.design@gmail.com</a><button class="copy js-copy" type="button" tabindex="-1"></button></p>
           <div class="contact__actions" data-pair="actions">
-            <a class="btn btn--primary js-mailto"><i data-icon="mail"></i>Enviar mensagem</a>
-            <a class="btn btn--ghost" href="curriculo.pdf" download="Bruna_Sousa_curriculo.pdf">Currículo PDF</a>
+            <a class="btn btn--primary js-mailto" href="mailto:bsvaz.design@gmail.com" tabindex="-1"><i data-icon="mail"></i>Enviar e-mail</a>
+            <a class="btn btn--ghost" href="curriculo.pdf" download="Bruna_Sousa_curriculo.pdf" tabindex="-1">Baixar currículo (PDF)</a>
           </div>
         </div>
       </div>
@@ -138,17 +149,16 @@
       <div class="contact__center">
         <p class="eyebrow" data-pair="eyebrow">Contato</p>
         <h2 class="contact__title" data-pair="title">Vamos conversar?</h2>
-        <p class="contact__mail" data-pair="mail">bsvaz.design@gmail.com</p>
+        <p class="contact__mail" data-pair="mail"><a class="mail-link" href="mailto:bsvaz.design@gmail.com">bsvaz.design@gmail.com</a><button class="copy js-copy" type="button" aria-live="polite"></button></p>
         <div class="contact__actions" data-pair="actions">
-          <a class="btn btn--primary js-mailto"><i data-icon="mail"></i>Enviar mensagem</a>
-          <a class="btn btn--ghost" href="curriculo.pdf" download="Bruna_Sousa_curriculo.pdf">Currículo PDF</a>
+          <a class="btn btn--primary js-mailto" href="mailto:bsvaz.design@gmail.com"><i data-icon="mail"></i>Enviar e-mail</a>
+          <a class="btn btn--ghost" href="curriculo.pdf" download="Bruna_Sousa_curriculo.pdf">Baixar currículo (PDF)</a>
         </div>
       </div>
       <!-- rodapé só desta seção final -->
       <footer class="contact__footer">
         <span>© 2026 Bruna Sousa</span>
-        <span class="contact__social">LinkedIn (em breve) · Instagram (em breve)</span>
-        <a href="#topo">voltar ao topo <i data-icon="arrow-up"></i></a>
+        <a href="#topo">Voltar ao topo <i data-icon="arrow-up"></i></a>
       </footer>
     </section>
   </main>

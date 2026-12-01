@@ -1,0 +1,3 @@
+# GitHub Pages: não publicar as notas internas do projeto
+exclude:
+  - CLAUDE.md
