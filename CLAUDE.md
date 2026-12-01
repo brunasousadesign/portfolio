@@ -1,7 +1,9 @@
 # Portfólio Bruna Sousa — notas do projeto
 
 Site estático (HTML + CSS + JS, sem build). Publicado pelo GitHub Pages a partir da
-branch `main`, raiz do repositório: https://bsvazdesign-droid.github.io/bruna-sousa-portfolio/
+branch `main`, raiz do repositório `brunasousadesign/portfolio`:
+https://brunasousadesign.github.io/portfolio/
+(antes: usuário `bsvazdesign-droid`, repositório `bruna-sousa-portfolio` — esses links antigos não funcionam mais.)
 
 ## Rodar localmente
 `.claude/launch.json` (ignorado pelo git) sobe um servidor estático:
@@ -68,5 +70,5 @@ e-mail tocável com "Copiar".
 - As peças do Encontro Amazônico (capa, card de notícia, banner fechado) dizem
   "Perceria Acadêmica" em vez de "Parceria Acadêmica" — corrigir nos arquivos de origem.
 - LinkedIn e Instagram: incluir no rodapé quando os perfis existirem.
-- Domínio próprio: ainda não configurado (o site usa o endereço do GitHub Pages).
-  Ao configurar, criar o arquivo `CNAME` na raiz com o domínio e atualizar o endereço no topo.
+- Domínio próprio: não usado (escolha: o endereço grátis do GitHub Pages).
+  Se um dia comprar um domínio, criar o arquivo `CNAME` na raiz com ele e atualizar o endereço no topo.
